@@ -26,3 +26,10 @@ CAGELITE_LIVE_TEST=1 go test -race -count=1 -run TestLiveApplicationExitChange .
 ## 致谢
 
 Wi-Fi 状态读取改编自 TestBirdAI/Claude-Cage，见 [LICENSE.Claude-Cage](../LICENSE.Claude-Cage)。内置终端使用 [SwiftTerm](https://github.com/migueldeicaza/SwiftTerm)，第三方许可文件随应用打包。
+
+## 发布
+
+[Release 工作流](https://github.com/TestBirdAI/Cage-Lite/actions/workflows/release.yml) 生成 Apple 芯片沙箱版，使用临时签名，未公证，不含系统扩展。
+
+- **正式版**　推送 `v1.2.3` 或 `1.2.3` 格式的标签。应用版本取自标签。优先使用 [更新日志](../CHANGELOG.md) 的 `## [1.2.3]` 章节，缺失时按提交记录生成并写回 `main`。
+- **预发布**　普通提交不触发构建。选择 **Run workflow** 或执行 `gh workflow run release.yml --ref main`。每次更新同一个 [preview](https://github.com/TestBirdAI/Cage-Lite/releases/tag/preview)，保留所有正式版。

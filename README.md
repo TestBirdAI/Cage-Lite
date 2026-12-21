@@ -7,7 +7,7 @@
 <p align="center">在 macOS 原生沙箱中运行 Claude Code，绑定专线，隔离多个账号。</p>
 
 <p align="center">
-  <a href="docs/build.md">构建与安装</a>　·　<a href="docs/guide.md">使用指南</a>　·　<a href="system/README.md">系统保护模式</a>
+  <a href="https://github.com/TestBirdAI/Cage-Lite/releases">下载</a>　·　<a href="docs/build.md">构建与安装</a>　·　<a href="docs/guide.md">使用指南</a>　·　<a href="system/README.md">系统保护模式</a>　·　<a href="CHANGELOG.md">更新日志</a>
 </p>
 
 ## 快速开始
