@@ -1,0 +1,17 @@
+.DS_Store
+.build/
+.swiftpm/
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.log
+.env
+.env.local
+*.p12
+*.key
+*.mobileprovision
+/core/cagelite-core
+/core/coverage.out
+system/*.xcodeproj/project.xcworkspace/
+*.provisionprofile

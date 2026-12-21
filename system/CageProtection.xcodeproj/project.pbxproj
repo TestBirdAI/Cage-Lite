@@ -1,0 +1,31 @@
+// !$*UTF8*$!
+{ archiveVersion = 1; classes = {}; objectVersion = 56;
+objects = {
+ A00000000000000000000001 = {isa = PBXProject; attributes = {BuildIndependentTargetsInParallel = YES;}; buildConfigurationList = A00000000000000000000005; compatibilityVersion = "Xcode 14.0"; developmentRegion = en; knownRegions = (en,Base,); mainGroup = A00000000000000000000002; productRefGroup = A00000000000000000000003; projectDirPath = ""; projectRoot = ""; targets = (B00000000000000000000001,C00000000000000000000001,);};
+ A00000000000000000000002 = {isa = PBXGroup; children = (C00000000000000000000010,C00000000000000000000011,C00000000000000000000012,A00000000000000000000003,);sourceTree = "<group>";};
+ A00000000000000000000003 = {isa = PBXGroup; name = Products;children = (B00000000000000000000002,C00000000000000000000002,);sourceTree = "<group>";};
+ A00000000000000000000004 = {isa = XCBuildConfiguration; name = Release; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; SDKROOT = macosx; MACOSX_DEPLOYMENT_TARGET = 15.0; ARCHS = "$(NATIVE_ARCH_ACTUAL)"; ONLY_ACTIVE_ARCH = NO; SWIFT_VERSION = 5.0; CODE_SIGN_STYLE = Automatic; CODE_SIGN_IDENTITY = "Apple Development"; ENABLE_HARDENED_RUNTIME = YES; ENABLE_USER_SCRIPT_SANDBOXING = NO; MARKETING_VERSION = 0.4.5; CURRENT_PROJECT_VERSION = 9; };};
+ A00000000000000000000005 = {isa = XCConfigurationList;buildConfigurations = (A00000000000000000000004,); defaultConfigurationName = Release; defaultConfigurationIsVisible = 0;};
+ B00000000000000000000001 = {isa = PBXNativeTarget; name = CageProtection; productName = "Cage Lite"; buildConfigurationList = B00000000000000000000005; buildPhases = (B00000000000000000000003,B00000000000000000000007,); buildRules = (); dependencies = (B00000000000000000000006,);productReference = B00000000000000000000002;productType = "com.apple.product-type.application";};
+ B00000000000000000000002 = {isa = PBXFileReference; explicitFileType = wrapper.application; path = "Cage Lite.app";sourceTree = BUILT_PRODUCTS_DIR;};
+ B00000000000000000000003 = {isa = PBXShellScriptBuildPhase; alwaysOutOfDate = 1;buildActionMask = 2147483647;files = ();inputPaths = ();outputPaths = ("$(TARGET_BUILD_DIR)/$(EXECUTABLE_PATH)",);runOnlyForDeploymentPostprocessing = 0; name = "Package verified SwiftPM application";shellPath = /bin/sh; shellScript = "/bin/sh package-host.sh";};
+ B00000000000000000000004 = {isa = XCBuildConfiguration; name = Release; buildSettings = { PRODUCT_BUNDLE_IDENTIFIER = com.testbird.cagelite; PRODUCT_NAME = "Cage Lite"; EXECUTABLE_NAME = CageLite; INFOPLIST_FILE = ../app/Info.plist; CODE_SIGN_ENTITLEMENTS = Host.entitlements; MACOSX_DEPLOYMENT_TARGET = 14.0; };};
+ B00000000000000000000005 = {isa = XCConfigurationList; buildConfigurations = (B00000000000000000000004,); defaultConfigurationName = Release;defaultConfigurationIsVisible = 0;};
+ B00000000000000000000006 = {isa = PBXTargetDependency; target = C00000000000000000000001;targetProxy = B00000000000000000000009;};
+ B00000000000000000000007 = {isa = PBXCopyFilesBuildPhase;buildActionMask = 2147483647;dstPath = "$(CONTENTS_FOLDER_PATH)/Library/SystemExtensions";dstSubfolderSpec = 16;files = (B00000000000000000000008,);name = "Embed System Extensions";runOnlyForDeploymentPostprocessing = 0;};
+ B00000000000000000000008 = {isa = PBXBuildFile;fileRef = C00000000000000000000002; settings = {ATTRIBUTES = (RemoveHeadersOnCopy,);};};
+ B00000000000000000000009 = {isa = PBXContainerItemProxy;containerPortal = A00000000000000000000001; proxyType = 1;remoteGlobalIDString = C00000000000000000000001;remoteInfo = CageNetwork;};
+ C00000000000000000000001 = {isa = PBXNativeTarget; name = CageNetwork;productName = CageNetwork;buildConfigurationList = C00000000000000000000005;buildPhases = (C00000000000000000000003,);buildRules = (); dependencies = ();productReference = C00000000000000000000002;productType = "com.apple.product-type.system-extension";};
+ C00000000000000000000002 = {isa = PBXFileReference;explicitFileType = "wrapper.system-extension"; path = com.testbird.cagelite.network.systemextension;sourceTree = BUILT_PRODUCTS_DIR;};
+ C00000000000000000000003 = {isa = PBXSourcesBuildPhase;buildActionMask = 2147483647;files = (C00000000000000000000020,C00000000000000000000021,C00000000000000000000022,);runOnlyForDeploymentPostprocessing = 0;};
+ C00000000000000000000004 = {isa = XCBuildConfiguration;name = Release;buildSettings = {CODE_SIGN_ENTITLEMENTS = Provider/Network.entitlements;INFOPLIST_FILE = Provider/Info.plist; PRODUCT_BUNDLE_IDENTIFIER = com.testbird.cagelite.network;PRODUCT_NAME = "$(PRODUCT_BUNDLE_IDENTIFIER)"; PRODUCT_MODULE_NAME = CageNetwork;EXECUTABLE_NAME = CageNetwork;SKIP_INSTALL = YES;SWIFT_OBJC_BRIDGING_HEADER = Provider/CageLine.h;OTHER_LDFLAGS = ("$(SRCROOT)/../build/system/libCageLine.a","-framework",SystemConfiguration,"-framework",CoreFoundation,"-framework",Security,"-lresolv",);};};
+ C00000000000000000000005 = {isa = XCConfigurationList;buildConfigurations = (C00000000000000000000004,);defaultConfigurationName = Release;defaultConfigurationIsVisible = 0;};
+ C00000000000000000000010 = {isa = PBXFileReference;lastKnownFileType = sourcecode.swift;path = Provider/main.swift;sourceTree = "<group>";};
+ C00000000000000000000011 = {isa = PBXFileReference;lastKnownFileType = sourcecode.swift;path = Provider/Policy.swift;sourceTree = "<group>";};
+ C00000000000000000000012 = {isa = PBXFileReference;lastKnownFileType = sourcecode.swift;path = Provider/Providers.swift;sourceTree = "<group>";};
+ C00000000000000000000020 = {isa = PBXBuildFile;fileRef = C00000000000000000000010;};
+ C00000000000000000000021 = {isa = PBXBuildFile;fileRef = C00000000000000000000011;};
+ C00000000000000000000022 = {isa = PBXBuildFile;fileRef = C00000000000000000000012;};
+};
+rootObject = A00000000000000000000001;
+}
